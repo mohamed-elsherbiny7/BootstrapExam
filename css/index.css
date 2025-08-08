@@ -1,0 +1,1195 @@
+/******************* general styel********************** */
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins";
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Montserrat";
+}
+.w-500 {
+  width: 800px;
+}
+
+.content-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-color {
+  color: #343434;
+}
+a {
+  text-decoration: none;
+}
+li {
+  list-style: none;
+}
+
+/****************** navbar************* */
+
+nav .active {
+  color: white !important;
+}
+.p-color {
+  color: #748182;
+}
+
+/* ?================ Header ======================== */
+
+#Home {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.7)),
+    url(../image/bg.jpg);
+  min-height: 100vh;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+.header-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+}
+.links ul li a {
+  width: 30px;
+  height: 30px;
+}
+.links ul {
+  position: absolute;
+  top: 65%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+}
+.header-content h1 {
+  font-size: 3.125rem;
+}
+.header-content h2 {
+  font-size: 60px;
+}
+.header-content h2::after {
+  content: "|";
+  animation: typing 7s infinite;
+  -webkit-animation: typing 7s infinite;
+}
+@media screen and (max-width: 768px) {
+  .header-content h2 {
+    font-size: 30px;
+  }
+}
+
+@keyframes typing {
+  0% {
+    content: "|";
+  }
+
+  1% {
+    content: "d";
+  }
+
+  2% {
+    content: "de";
+  }
+
+  3% {
+    content: "des";
+  }
+
+  4% {
+    content: "desi";
+  }
+
+  5% {
+    content: "desig";
+  }
+
+  6% {
+    content: "design";
+  }
+
+  7% {
+    content: "designe";
+  }
+
+  8% {
+    content: "designer";
+  }
+
+  9% {
+    content: "designer";
+  }
+
+  10% {
+    content: "designer";
+  }
+
+  11% {
+    content: "designer";
+  }
+
+  12% {
+    content: "designer";
+  }
+
+  13% {
+    content: "designer";
+  }
+
+  14% {
+    content: "design";
+  }
+
+  15% {
+    content: "desig";
+  }
+
+  16% {
+    content: "desi";
+  }
+
+  17% {
+    content: "des";
+  }
+
+  18% {
+    content: "de";
+  }
+
+  19% {
+    content: "d";
+  }
+
+  20% {
+    content: "";
+  }
+
+  21% {
+    content: "d";
+  }
+
+  22% {
+    content: "de";
+  }
+
+  23% {
+    content: "dev";
+  }
+
+  24% {
+    content: "deve";
+  }
+
+  25% {
+    content: "devel";
+  }
+
+  26% {
+    content: "develo";
+  }
+
+  27% {
+    content: "develop";
+  }
+
+  28% {
+    content: "develope";
+  }
+
+  29% {
+    content: "developer";
+  }
+
+  30% {
+    content: "developer";
+  }
+
+  31% {
+    content: "developer";
+  }
+
+  32% {
+    content: "developer";
+  }
+
+  33% {
+    content: "developer";
+  }
+
+  34% {
+    content: "developer";
+  }
+
+  35% {
+    content: "develop";
+  }
+
+  36% {
+    content: "develo";
+  }
+
+  37% {
+    content: "devel";
+  }
+
+  38% {
+    content: "deve";
+  }
+
+  39% {
+    content: "dev";
+  }
+
+  40% {
+    content: "de";
+  }
+
+  41% {
+    content: "d";
+  }
+
+  42% {
+    content: "";
+  }
+
+  43% {
+    content: "F";
+  }
+
+  44% {
+    content: "Fr";
+  }
+
+  45% {
+    content: "Fre";
+  }
+
+  46% {
+    content: "Free";
+  }
+
+  47% {
+    content: "Freel";
+  }
+
+  48% {
+    content: "Freela";
+  }
+
+  49% {
+    content: "Freelan";
+  }
+
+  50% {
+    content: "Freelanc";
+  }
+
+  51% {
+    content: "Freelance";
+  }
+
+  52% {
+    content: "Freelancer";
+  }
+
+  53% {
+    content: "Freelancer";
+  }
+
+  54% {
+    content: "Freelancer";
+  }
+
+  55% {
+    content: "Freelancer";
+  }
+
+  56% {
+    content: "Freelancer";
+  }
+
+  57% {
+    content: "Freelancer";
+  }
+
+  58% {
+    content: "Freelance";
+  }
+
+  59% {
+    content: "Freelanc";
+  }
+
+  60% {
+    content: "Freelan";
+  }
+
+  61% {
+    content: "Freela";
+  }
+
+  62% {
+    content: "Freel";
+  }
+
+  63% {
+    content: "Free";
+  }
+
+  64% {
+    content: "Fre";
+  }
+
+  65% {
+    content: "Fr";
+  }
+
+  66% {
+    content: "F";
+  }
+
+  67% {
+    content: "";
+  }
+
+  68% {
+    content: "";
+  }
+
+  69% {
+    content: "L";
+  }
+
+  70% {
+    content: "La";
+  }
+
+  71% {
+    content: "Larr";
+  }
+
+  72% {
+    content: "Larry";
+  }
+
+  73% {
+    content: "Larry ";
+  }
+
+  74% {
+    content: "Larry D";
+  }
+
+  75% {
+    content: "Larry Da";
+  }
+
+  76% {
+    content: "Larry Dan";
+  }
+
+  77% {
+    content: "Larry Dani";
+  }
+
+  78% {
+    content: "Larry Danie";
+  }
+
+  79% {
+    content: "Larry Daniel";
+  }
+
+  80% {
+    content: "Larry Daniels";
+  }
+
+  81% {
+    content: "Larry Daniels";
+  }
+
+  82% {
+    content: "Larry Daniels";
+  }
+
+  83% {
+    content: "Larry Daniel";
+  }
+
+  84% {
+    content: "Larry Danie";
+  }
+
+  85% {
+    content: "Larry Dani";
+  }
+
+  86% {
+    content: "Larry Dan";
+  }
+
+  87% {
+    content: "Larry Da";
+  }
+
+  88% {
+    content: "Larry D";
+  }
+
+  89% {
+    content: "Larry ";
+  }
+
+  90% {
+    content: "Larry";
+  }
+
+  91% {
+    content: "Larr";
+  }
+
+  92% {
+    content: "Lar";
+  }
+
+  93% {
+    content: "La";
+  }
+
+  94% {
+    content: "L";
+  }
+
+  95% {
+    content: "";
+  }
+}
+@keyframes typing {
+  0% {
+    content: "";
+  }
+
+  1% {
+    content: "d";
+  }
+
+  2% {
+    content: "de";
+  }
+
+  3% {
+    content: "des";
+  }
+
+  4% {
+    content: "desi";
+  }
+
+  5% {
+    content: "desig";
+  }
+
+  6% {
+    content: "design";
+  }
+
+  7% {
+    content: "designe";
+  }
+
+  8% {
+    content: "designer";
+  }
+
+  9% {
+    content: "designer";
+  }
+
+  10% {
+    content: "designer";
+  }
+
+  11% {
+    content: "designer";
+  }
+
+  12% {
+    content: "designer";
+  }
+
+  13% {
+    content: "designer";
+  }
+
+  14% {
+    content: "design";
+  }
+
+  15% {
+    content: "desig";
+  }
+
+  16% {
+    content: "desi";
+  }
+
+  17% {
+    content: "des";
+  }
+
+  18% {
+    content: "de";
+  }
+
+  19% {
+    content: "d";
+  }
+
+  20% {
+    content: "";
+  }
+
+  21% {
+    content: "d";
+  }
+
+  22% {
+    content: "de";
+  }
+
+  23% {
+    content: "dev";
+  }
+
+  24% {
+    content: "deve";
+  }
+
+  25% {
+    content: "devel";
+  }
+
+  26% {
+    content: "develo";
+  }
+
+  27% {
+    content: "develop";
+  }
+
+  28% {
+    content: "develope";
+  }
+
+  29% {
+    content: "developer";
+  }
+
+  30% {
+    content: "developer";
+  }
+
+  31% {
+    content: "developer";
+  }
+
+  32% {
+    content: "developer";
+  }
+
+  33% {
+    content: "developer";
+  }
+
+  34% {
+    content: "developer";
+  }
+
+  35% {
+    content: "develop";
+  }
+
+  36% {
+    content: "develo";
+  }
+
+  37% {
+    content: "devel";
+  }
+
+  38% {
+    content: "deve";
+  }
+
+  39% {
+    content: "dev";
+  }
+
+  40% {
+    content: "de";
+  }
+
+  41% {
+    content: "d";
+  }
+
+  42% {
+    content: "";
+  }
+
+  43% {
+    content: "F";
+  }
+
+  44% {
+    content: "Fr";
+  }
+
+  45% {
+    content: "Fre";
+  }
+
+  46% {
+    content: "Free";
+  }
+
+  47% {
+    content: "Freel";
+  }
+
+  48% {
+    content: "Freela";
+  }
+
+  49% {
+    content: "Freelan";
+  }
+
+  50% {
+    content: "Freelanc";
+  }
+
+  51% {
+    content: "Freelance";
+  }
+
+  52% {
+    content: "Freelancer";
+  }
+
+  53% {
+    content: "Freelancer";
+  }
+
+  54% {
+    content: "Freelancer";
+  }
+
+  55% {
+    content: "Freelancer";
+  }
+
+  56% {
+    content: "Freelancer";
+  }
+
+  57% {
+    content: "Freelancer";
+  }
+
+  58% {
+    content: "Freelance";
+  }
+
+  59% {
+    content: "Freelanc";
+  }
+
+  60% {
+    content: "Freelan";
+  }
+
+  61% {
+    content: "Freela";
+  }
+
+  62% {
+    content: "Freel";
+  }
+
+  63% {
+    content: "Free";
+  }
+
+  64% {
+    content: "Fre";
+  }
+
+  65% {
+    content: "Fr";
+  }
+
+  66% {
+    content: "F";
+  }
+
+  67% {
+    content: "";
+  }
+
+  68% {
+    content: "";
+  }
+
+  69% {
+    content: "L";
+  }
+
+  70% {
+    content: "La";
+  }
+
+  71% {
+    content: "Larr";
+  }
+
+  72% {
+    content: "Larry";
+  }
+
+  73% {
+    content: "Larry ";
+  }
+
+  74% {
+    content: "Larry D";
+  }
+
+  75% {
+    content: "Larry Da";
+  }
+
+  76% {
+    content: "Larry Dan";
+  }
+
+  77% {
+    content: "Larry Dani";
+  }
+
+  78% {
+    content: "Larry Danie";
+  }
+
+  79% {
+    content: "Larry Daniel";
+  }
+
+  80% {
+    content: "Larry Daniels";
+  }
+
+  81% {
+    content: "Larry Daniels";
+  }
+
+  82% {
+    content: "Larry Daniels";
+  }
+
+  83% {
+    content: "Larry Daniel";
+  }
+
+  84% {
+    content: "Larry Danie";
+  }
+
+  85% {
+    content: "Larry Dani";
+  }
+
+  86% {
+    content: "Larry Dan";
+  }
+
+  87% {
+    content: "Larry Da";
+  }
+
+  88% {
+    content: "Larry D";
+  }
+
+  89% {
+    content: "Larry ";
+  }
+
+  90% {
+    content: "Larry";
+  }
+
+  91% {
+    content: "Larr";
+  }
+
+  92% {
+    content: "Lar";
+  }
+
+  93% {
+    content: "La";
+  }
+
+  94% {
+    content: "L";
+  }
+
+  95% {
+    content: "";
+  }
+}
+/* ?================ about ======================== */
+
+#about .about-img::before {
+  content: "";
+  width: 80%;
+  height: 80%;
+  position: absolute;
+  left: -44px;
+  bottom: -30px;
+  background-image: url(../image/dots.png);
+  background-repeat: repeat;
+  z-index: -1;
+}
+#about .sup-header {
+  color: #999;
+  margin-top: -5px;
+  letter-spacing: 2px;
+}
+#about .about-paragraph {
+  line-height: 1.6;
+  margin: 15px 0;
+  font-size: 15px;
+  color: #748182;
+}
+.progress,
+.progress-stacked {
+  --bs-progress-bar-bg: black;
+}
+.black-btn {
+  background-color: black;
+  color: #fff;
+  font-size: 13px;
+  padding: 10px 30px;
+  transition: all 0.5s;
+}
+.white-btn {
+  background-color: #fff;
+  color: #343434;
+  border: 1px solid black;
+  font-size: 13px;
+  padding: 10px 30px;
+  transition: all 0.5s;
+}
+.black-btn:hover {
+  background-color: #fff;
+  border: 1px solid black;
+  color: #343434;
+}
+.special:hover {
+  background-color: black;
+  border: 1px solid white;
+  color: white;
+}
+
+/* ?================ about ======================== */
+
+.services h2 {
+  border-bottom: dotted #f4f4f4 5px;
+  width: fit-content;
+  margin: auto;
+}
+.services .inner {
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.292);
+  padding-block: 3.125rem;
+  padding-inline: 1.25rem;
+}
+
+.services .inner span {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  transition: all 0.5s;
+  -webkit-transition: all 0.5s;
+  -moz-transition: all 0.5s;
+  -ms-transition: all 0.5s;
+  -o-transition: all 0.5s;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  padding: 15px;
+}
+.services .inner:hover span {
+  color: white !important;
+  background-color: black !important;
+}
+
+/* *********************Portfolio.************ */
+.work {
+  padding: 100px 0 70px;
+}
+.work h2 {
+  border-bottom: dotted #f4f4f4 5px;
+  width: fit-content;
+  margin: auto;
+}
+
+.work .layer {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background-color: white;
+  transition: opacity 0.8s;
+  -webkit-transition: opacity 0.8s;
+  -moz-transition: opacity 0.8s;
+  -ms-transition: opacity 0.8s;
+  -o-transition: opacity 0.8s;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.work .image:hover .layer {
+  opacity: 0.8;
+}
+.work .inner {
+  padding: 10px;
+}
+
+.work .image {
+  transition: border 0.7s;
+  -webkit-transition: border 0.7s;
+  -moz-transition: border 0.7s;
+  -ms-transition: border 0.7s;
+  -o-transition: border 0.7s;
+}
+.work .image:hover {
+  border: 6px solid #d7d5d6 ;
+}
+.work .layer .icon .i {
+  width: 40px;
+  height: 40px;
+}
+
+.work .layer .icon .i:hover {
+  color: black !important;
+  background-color: transparent !important;
+  border: 2px solid #d7d5d6;
+  transition: all 0.5s;
+  -webkit-transition: all 0.5s;
+  -moz-transition: all 0.5s;
+  -ms-transition: all 0.5s;
+  -o-transition: all 0.5s;
+}
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+  background-color: #343434;
+}
+
+/* client++++++++++++++++++ */
+.clients .heading h2 {
+  border-bottom: dotted #f4f4f4 5px;
+  width: fit-content;
+  margin: auto;
+}
+
+/* clients************ */
+.clients .image {
+  width: 80px;
+  margin: auto;
+}
+.carousel-indicators [data-bs-target] {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: #d6d6d6;
+}
+
+/* =====================count================== */
+
+/* =====================team================== */
+
+.team .heading {
+  border-bottom: dotted #f4f4f4 5px;
+  width: fit-content;
+  margin: auto;
+}
+
+.team .inner {
+  background-color: #5b5b5b;
+}
+
+.team .inner {
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+
+.team .icon ul {
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+}
+
+.team .inner .layer {
+  width: 96%;
+  height: 96%;
+  margin: auto;
+  opacity: 0;
+  transform: translateY(10px);
+}
+.team .inner:hover .layer {
+  cursor: pointer;
+  opacity: 0.8;
+  transform: rotateY(0deg) scale(1, 1);
+}
+
+.team .image {
+  overflow: hidden;
+}
+
+ .team .inner:hover img {
+  transform: scale(1.2);
+  transition: all 0.5s;
+  -webkit-transition: all 0.5s;
+  -moz-transition: all 0.5s;
+  -ms-transition: all 0.5s;
+  -o-transition: all 0.5s;
+}
+.team .icon ul li a {
+  width: 20px;
+  height: 20px;
+  background-color: black;
+  color: white;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  padding: 10px;
+  transition: all 0.5s;
+  -webkit-transition: all 0.5s;
+  -moz-transition: all 0.5s;
+  -ms-transition: all 0.5s;
+  -o-transition: all 0.5s;
+}
+
+.team .icon ul li a:hover {
+  background-color: white;
+  color: black;
+  border: 2px solid black;
+}
+
+/* contact */
+
+.contact .heading {
+  border-bottom: dotted #f4f4f4 5px;
+  width: fit-content;
+  margin: auto;
+}
+
+.contact .inner .icon {
+  background-color: #f7f7f7;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  text-align: center;
+  margin: auto;
+  transition: all 0.5s;
+  -webkit-transition: all 0.5s;
+  -moz-transition: all 0.5s;
+  -ms-transition: all 0.5s;
+  -o-transition: all 0.5s;
+}
+.contact .inner .icon i {
+  padding-top: 20px;
+  font-size: 20px;
+}
+
+.contact .inner .icon:hover {
+  background-color: black;
+  color: white;
+}
+.contact .container {
+  width: 65% !important;
+}
+
+.form-control:focus {
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+  border-color: transparent;
+  outline: none;
+  box-shadow: none;
+}
+
+.contact input,
+textarea {
+  background-color: #f4f4f4 !important;
+}
+
+.contact button {
+  font-size: 14px;
+  transition: all 0.4s;
+  -webkit-transition: all 0.4s;
+  -moz-transition: all 0.4s;
+  -ms-transition: all 0.4s;
+  -o-transition: all 0.4s;
+}
+
+.contact button:hover {
+  background-color: white !important;
+  color: black !important;
+  border: 1px solid black !important;
+}
+
+/* footer */
+
+footer {
+  background-color: #1c1c1c;
+}
